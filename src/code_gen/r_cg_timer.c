@@ -164,6 +164,7 @@ void R_TAU0_Create(void)
     P3 &= 0xFEU;
     PM3 &= 0xFEU;
     /* Set TO03 pin */
+	PMC12 &= 0xDFU;
     P12 &= 0xDFU;
     PM12 &= 0xDFU;
     /* Set TO06 pin */
@@ -350,6 +351,7 @@ void R_TMR_RD0_Create(void)
     TRDGRA0 = _032A_TMRD_TRDGRA0_VALUE;
     TRDGRD0 = _0195_TMRD_TRDGRD0_VALUE;
     /* Set TRDIOD0 pin */
+	PMC12 &= 0xFEU;
     POM12 &= 0xFEU;
     PM12 &= 0xFEU;
     P12 &= 0xFEU;
